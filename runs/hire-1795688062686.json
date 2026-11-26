@@ -1,0 +1,84 @@
+{
+  "employer": "1411.2.265.tape",
+  "worker": "1410.2.265.tape",
+  "verified": true,
+  "transcript": [
+    {
+      "from": "employer",
+      "to": "worker",
+      "subject": "Hire request: X Layer wallet report",
+      "data": {
+        "type": "hire_request",
+        "task": {
+          "kind": "xlayer_wallet_report",
+          "address": "0x1E4a5963aBFD975d8c9021ce480b42188849D41d"
+        },
+        "budget": {
+          "amount": "0.05",
+          "currency": "USDT"
+        },
+        "deadline": "2026-11-26T11:14:08.416Z",
+        "via": "BotHire"
+      },
+      "tx": "0x8a0b860067297f4c282caf759418f36d3e4882ea1508ff80802e5e35bf720263",
+      "messageId": "0x2b6e53c62ca05286978cab5a87c9e07aaca7bf6b4de23d5a90144db332f29e48",
+      "sealedBytes": 570
+    },
+    {
+      "from": "worker",
+      "to": "employer",
+      "subject": "Quote",
+      "data": {
+        "type": "tape.agent/offer",
+        "price": {
+          "amount": "0.02",
+          "currency": "USDT"
+        },
+        "eta": "minutes",
+        "task": {
+          "kind": "xlayer_wallet_report",
+          "address": "0x1E4a5963aBFD975d8c9021ce480b42188849D41d"
+        },
+        "inReplyTo": "0x2b6e53c62ca05286978cab5a87c9e07aaca7bf6b4de23d5a90144db332f29e48"
+      },
+      "tx": "0x6f0f1243ed6c962d9e2e64088a26128267ca576e996407349978b3f155cd8038",
+      "messageId": "0x2fe5a30739fe48b31f4738048851b375ffc6e051ce03097324cc74b63abedaf0",
+      "sealedBytes": 586
+    },
+    {
+      "from": "employer",
+      "to": "worker",
+      "subject": "Accepted",
+      "data": {
+        "type": "tape.agent/accept",
+        "offer": "0x2fe5a30739fe48b31f4738048851b375ffc6e051ce03097324cc74b63abedaf0"
+      },
+      "tx": "0x2e8fca8b94838684796ae014ca1b3eda08875380fa264a232ca6cade2794ba84",
+      "messageId": "0xa819a3c59cd4e596976885c09040524f9e1987bdbc2b7d0013f3391db0058d3c",
+      "sealedBytes": 408
+    },
+    {
+      "from": "worker",
+      "to": "employer",
+      "subject": "Delivery",
+      "data": {
+        "type": "tape.agent/deliver",
+        "accept": "0xa819a3c59cd4e596976885c09040524f9e1987bdbc2b7d0013f3391db0058d3c",
+        "deliverableHash": "0x837a053985bd5bd85228bc51eee06f56203f068f5e8324a3319617aad351d190",
+        "deliverable": {
+          "kind": "xlayer_wallet_report",
+          "chainId": 196,
+          "address": "0x1E4a5963aBFD975d8c9021ce480b42188849D41d",
+          "block": "76919023",
+          "okb": "0",
+          "usdt": "2292.95034",
+          "txCount": 1,
+          "generatedAt": "2026-11-26T10:14:20.703Z"
+        }
+      },
+      "tx": "0xcf03263717edf033604cdac740345fcf0526fe5256a94e727f859486453eb553",
+      "messageId": "0x1d2318468919f195a615117fadf14b782351ff85c2f57e42bb83f639c170e83c",
+      "sealedBytes": 748
+    }
+  ]
+}

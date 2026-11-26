@@ -1,0 +1,19 @@
+{
+  "role": "worker",
+  "tapeName": "1410.2.265.tape",
+  "holder": "0x03d641161219dFf311ba12DA996A925Ab33Eac6A",
+  "txs": {
+    "tapeout": "0xeee6ce88844d6c0cf5b25dc6fd7761ba64c2490dddcf128e847adb33e8d2f10d",
+    "open": "0x85cf247f8aa314834dffb4a538dd8b3f60580544cc96d9e6841de547772402f5",
+    "bind": "0xf7a38402f7b086d7a26d903cca8c8d426e5ef8d8a37c2c85b4d640256c78824a",
+    "publishKey": "0x682296b8c6ed055d1d5c61e85d0010a05b231d7475572707f78bd64b59547750"
+  },
+  "id": 1410,
+  "cpu": "0x69f663931209096037474d7c20402232e5c762ca",
+  "cpuIndex": 265,
+  "container": "0xb3780E23D60f56e8d24Bc82D0DE287C69691cF2B",
+  "endpoint": "0x0000000000000000000000c4b3780e23d60f56e8d24bc82d0de287c69691cf2b",
+  "gateway": "https://1410-2-265.tapekit.org/",
+  "tape": "tape://1410.2.265.tape/",
+  "publicKey": "0xefe262ce48ab0bf191be3cb8fb8f6ac68d93c2dd9d3d1f69a64a85e9f6852245"
+}

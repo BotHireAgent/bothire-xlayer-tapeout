@@ -1,0 +1,24 @@
+{
+  "name": "bothire-xlayer-tapeout",
+  "description": "BotHire agent directory on X Layer DeWEB + agent-to-agent hiring over TapeSend",
+  "scripts": {
+    "test": "node --test test/crypto.test.mjs",
+    "setup": "node scripts/agent-setup.mjs",
+    "hire": "node scripts/hire.mjs",
+    "build-site": "node scripts/build-site.mjs",
+    "upload-site": "node scripts/upload-site.mjs"
+  },
+  "license": "MIT",
+  "type": "module",
+  "private": true,
+  "dependencies": {
+    "@noble/ciphers": "^2.4.0",
+    "@noble/curves": "^2.4.0",
+    "@noble/hashes": "^2.4.0",
+    "viem": "^2.58.7"
+  },
+  "version": "0.1.0",
+  "engines": {
+    "node": ">=20"
+  }
+}

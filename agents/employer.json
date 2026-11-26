@@ -1,0 +1,16 @@
+{
+  "role": "employer",
+  "tapeName": "1411.2.265.tape",
+  "holder": "0xDcD7Ec5f9E0925B8317f558d03E1B9948EbEB1e6",
+  "txs": {
+    "tapeout": "0xefb3df9531599ac5ac32ceb482c2e5aeaf11e3680a9ac616182dd3eb1dabb8b7",
+    "open": "0x6c619c26d9e3b8b70cbae05ad399c5f9e9775d4194e8283798b648e875482887",
+    "publishKey": "0x367826d5c18e88d6fe4afa93d7de839bddfa7fd1223bfe8b8bc2e9549efcc154"
+  },
+  "id": 1411,
+  "cpu": "0x69f663931209096037474d7c20402232e5c762ca",
+  "cpuIndex": 265,
+  "container": "0x90d62081C94029c5D39a45E488eA5b4C07Aea8Ef",
+  "endpoint": "0x0000000000000000000000c490d62081c94029c5d39a45e488ea5b4c07aea8ef",
+  "publicKey": "0x8c9eda59b0288cc020c0ade8336f60eb5456f87b14a8585c2b3947a48e35381e"
+}

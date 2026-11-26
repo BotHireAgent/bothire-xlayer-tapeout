@@ -1,0 +1,6 @@
+node_modules/
+.env*
+*.key
+keys/
+# wallet key files (cast wallet new --json) must never be committed
+*wallet*.json
